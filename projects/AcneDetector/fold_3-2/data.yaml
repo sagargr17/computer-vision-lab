@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 12
+names: ['acne_scars', 'blackhead', 'cystic', 'flat_wart', 'folliculitis', 'keloid', 'milium', 'papular', 'purulent', 'sebo-crystan-conglo', 'syringoma', 'whitehead']
+
+roboflow:
+  workspace: testdg2
+  project: fold_3
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/testdg2/fold_3/dataset/2

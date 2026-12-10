@@ -1,0 +1,2 @@
+# This is the NeuralNetwork Used for the  transfer learning 
+dataset = "/home/icave/.cache/kagglehub/datasets/gillesokhin/nutrition5k-dataset/versions/6"

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 16
+names: ['Acne', 'Pimples', 'acne_scars', 'blackhead', 'conglobata', 'crystanlline', 'cystic', 'flat_wart', 'folliculitis', 'keloid', 'milium', 'papular', 'purulent', 'sebo-crystan-conglo', 'syringoma', 'whitehead']
+
+roboflow:
+  workspace: thaiancient
+  project: pimples-detection-euljk
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/thaiancient/pimples-detection-euljk/dataset/1
